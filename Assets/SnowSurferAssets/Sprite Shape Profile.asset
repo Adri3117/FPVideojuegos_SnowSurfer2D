@@ -17,8 +17,8 @@ MonoBehaviour:
     m_End: 179
     m_Order: 0
     m_Sprites:
-    - {fileID: -7106506581416268285, guid: 1991301ea6a1aeb4d97409a764666448, type: 3}
-  m_FillTexture: {fileID: 2800000, guid: 8c8ca6d336b2f5048986213f579244e3, type: 3}
+    - {fileID: 2266547828166030713, guid: 77734e73ac585564faa8ae33fda97eb2, type: 3}
+  m_FillTexture: {fileID: 2800000, guid: b3a6d84f09e8edf4d870fab89d0bc19e, type: 3}
   m_CornerSprites:
   - m_CornerType: 0
     m_Sprites:
@@ -44,5 +44,5 @@ MonoBehaviour:
   - m_CornerType: 7
     m_Sprites:
     - {fileID: 21300000, guid: 608e61deb05c54660bebf5a4dd2ee02d, type: 3}
-  m_FillOffset: 0
+  m_FillOffset: -0.051
   m_UseSpriteBorders: 1

@@ -1,0 +1,2771 @@
+fileFormatVersion: 2
+guid: d94261288fa9f1f4f8c770bf4cd43c76
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8418113825339231303
+    second: Baldosas de bosque encantado_0
+  - first:
+      213: -8332340553483713943
+    second: Baldosas de bosque encantado_1
+  - first:
+      213: 5639812654695370134
+    second: Baldosas de bosque encantado_2
+  - first:
+      213: -5363954296668661134
+    second: Baldosas de bosque encantado_3
+  - first:
+      213: -2298372916968998016
+    second: Baldosas de bosque encantado_4
+  - first:
+      213: -5030588387982850654
+    second: Baldosas de bosque encantado_5
+  - first:
+      213: 2946989933102067542
+    second: Baldosas de bosque encantado_6
+  - first:
+      213: 6848642073021494527
+    second: Baldosas de bosque encantado_7
+  - first:
+      213: 4094984910848701915
+    second: Baldosas de bosque encantado_8
+  - first:
+      213: -1895202270501698249
+    second: Baldosas de bosque encantado_9
+  - first:
+      213: -8118856297966465389
+    second: Baldosas de bosque encantado_10
+  - first:
+      213: 3793936944221458459
+    second: Baldosas de bosque encantado_11
+  - first:
+      213: -1061768850171579499
+    second: Baldosas de bosque encantado_12
+  - first:
+      213: -2521329946679494401
+    second: Baldosas de bosque encantado_13
+  - first:
+      213: 8708183801695838889
+    second: Baldosas de bosque encantado_14
+  - first:
+      213: 4574929899549174867
+    second: Baldosas de bosque encantado_15
+  - first:
+      213: -3962429395200230623
+    second: Baldosas de bosque encantado_16
+  - first:
+      213: -7793629842044642240
+    second: Baldosas de bosque encantado_17
+  - first:
+      213: 1431643900446399321
+    second: Baldosas de bosque encantado_18
+  - first:
+      213: -8595141780542837602
+    second: Baldosas de bosque encantado_19
+  - first:
+      213: 3145269415665739787
+    second: Baldosas de bosque encantado_20
+  - first:
+      213: 1163380955231817455
+    second: Baldosas de bosque encantado_21
+  - first:
+      213: 6127847398429846058
+    second: Baldosas de bosque encantado_22
+  - first:
+      213: -8463348104908052329
+    second: Baldosas de bosque encantado_23
+  - first:
+      213: 6866887827873408212
+    second: Baldosas de bosque encantado_24
+  - first:
+      213: 5769347361055375149
+    second: Baldosas de bosque encantado_25
+  - first:
+      213: 1451400361229481608
+    second: Baldosas de bosque encantado_26
+  - first:
+      213: 6201567217403204028
+    second: Baldosas de bosque encantado_27
+  - first:
+      213: 7450023231277842988
+    second: Baldosas de bosque encantado_28
+  - first:
+      213: -1629572458584738573
+    second: Baldosas de bosque encantado_29
+  - first:
+      213: -3383905496345357861
+    second: Baldosas de bosque encantado_30
+  - first:
+      213: 8384808119328653365
+    second: Baldosas de bosque encantado_31
+  - first:
+      213: -5695713918685137593
+    second: Baldosas de bosque encantado_32
+  - first:
+      213: 7866546861037337927
+    second: Baldosas de bosque encantado_33
+  - first:
+      213: -4715520883069840523
+    second: Baldosas de bosque encantado_34
+  - first:
+      213: -8955331815554263483
+    second: Baldosas de bosque encantado_35
+  - first:
+      213: -9155741007063213032
+    second: Baldosas de bosque encantado_36
+  - first:
+      213: 4552697879401394666
+    second: Baldosas de bosque encantado_37
+  - first:
+      213: 8895603347046110874
+    second: Baldosas de bosque encantado_38
+  - first:
+      213: 4147975942855863359
+    second: Baldosas de bosque encantado_39
+  - first:
+      213: 9141989769095143425
+    second: Baldosas de bosque encantado_40
+  - first:
+      213: -1905814167070089929
+    second: Baldosas de bosque encantado_41
+  - first:
+      213: 4567470329351180273
+    second: Baldosas de bosque encantado_42
+  - first:
+      213: 841971523975143693
+    second: Baldosas de bosque encantado_43
+  - first:
+      213: 155822087597880886
+    second: Baldosas de bosque encantado_44
+  - first:
+      213: -7047955405782700639
+    second: Baldosas de bosque encantado_45
+  - first:
+      213: 3898372863792011681
+    second: Baldosas de bosque encantado_46
+  - first:
+      213: -7761928174986036773
+    second: Baldosas de bosque encantado_47
+  - first:
+      213: -3162590007479199050
+    second: Baldosas de bosque encantado_48
+  - first:
+      213: -9092171125268397716
+    second: Baldosas de bosque encantado_49
+  - first:
+      213: 810466786321928841
+    second: Baldosas de bosque encantado_50
+  - first:
+      213: -6933589700221948467
+    second: Baldosas de bosque encantado_51
+  - first:
+      213: -114412305282803153
+    second: Baldosas de bosque encantado_52
+  - first:
+      213: 5546253961339836892
+    second: Baldosas de bosque encantado_53
+  - first:
+      213: 1640221018672990426
+    second: Baldosas de bosque encantado_54
+  - first:
+      213: -7293285967367646126
+    second: Baldosas de bosque encantado_55
+  - first:
+      213: -3282448347825149981
+    second: Baldosas de bosque encantado_56
+  - first:
+      213: -3646432295744263393
+    second: Baldosas de bosque encantado_57
+  - first:
+      213: -3014149140669399795
+    second: Baldosas de bosque encantado_58
+  - first:
+      213: 8848846966928796799
+    second: Baldosas de bosque encantado_59
+  - first:
+      213: 5747083185767568747
+    second: Baldosas de bosque encantado_60
+  - first:
+      213: 1067636384278048632
+    second: Baldosas de bosque encantado_61
+  - first:
+      213: -771487058847273053
+    second: Baldosas de bosque encantado_62
+  - first:
+      213: 4993143268343595582
+    second: Baldosas de bosque encantado_63
+  - first:
+      213: -6727451790231054276
+    second: Baldosas de bosque encantado_64
+  - first:
+      213: 5615710013028423047
+    second: Baldosas de bosque encantado_65
+  - first:
+      213: 1557818809801573389
+    second: Baldosas de bosque encantado_66
+  - first:
+      213: 9173164804172425893
+    second: Baldosas de bosque encantado_67
+  - first:
+      213: 6769585753107586662
+    second: Baldosas de bosque encantado_68
+  - first:
+      213: 3998454469535217694
+    second: Baldosas de bosque encantado_69
+  - first:
+      213: 3411747663863999641
+    second: Baldosas de bosque encantado_70
+  - first:
+      213: -6626627087534972731
+    second: Baldosas de bosque encantado_71
+  - first:
+      213: 2789228019172365940
+    second: Baldosas de bosque encantado_72
+  - first:
+      213: -8539511057697578130
+    second: Baldosas de bosque encantado_73
+  - first:
+      213: -7456329160845383279
+    second: Baldosas de bosque encantado_74
+  - first:
+      213: 1768166872255892348
+    second: Baldosas de bosque encantado_75
+  - first:
+      213: 5601782003788636576
+    second: Baldosas de bosque encantado_76
+  - first:
+      213: 4851610620428342065
+    second: Baldosas de bosque encantado_77
+  - first:
+      213: 4596434443457801786
+    second: Baldosas de bosque encantado_78
+  - first:
+      213: -6458030450682675375
+    second: Baldosas de bosque encantado_79
+  - first:
+      213: 3234363562288458405
+    second: Baldosas de bosque encantado_80
+  - first:
+      213: 7997762994182761529
+    second: Baldosas de bosque encantado_81
+  - first:
+      213: -2329490399789900908
+    second: Baldosas de bosque encantado_82
+  - first:
+      213: -7613390180418244855
+    second: Baldosas de bosque encantado_83
+  - first:
+      213: 6287154774212860609
+    second: Baldosas de bosque encantado_84
+  - first:
+      213: -1612458378500919633
+    second: Baldosas de bosque encantado_85
+  - first:
+      213: 151173109071523743
+    second: Baldosas de bosque encantado_86
+  - first:
+      213: 1322534825319693074
+    second: Baldosas de bosque encantado_87
+  - first:
+      213: -3830796804062552607
+    second: Baldosas de bosque encantado_88
+  - first:
+      213: -1143249680801691380
+    second: Baldosas de bosque encantado_89
+  - first:
+      213: 8957165459547854325
+    second: Baldosas de bosque encantado_90
+  - first:
+      213: 6334613149619029241
+    second: Baldosas de bosque encantado_91
+  - first:
+      213: 901222104788907438
+    second: Baldosas de bosque encantado_92
+  - first:
+      213: -5671695852119300470
+    second: Baldosas de bosque encantado_93
+  - first:
+      213: 153967488473925948
+    second: Baldosas de bosque encantado_94
+  - first:
+      213: 974691052683142761
+    second: Baldosas de bosque encantado_95
+  - first:
+      213: -6295008392196480489
+    second: Baldosas de bosque encantado_96
+  - first:
+      213: 121973079949599385
+    second: Baldosas de bosque encantado_97
+  - first:
+      213: -8805428609818194046
+    second: Baldosas de bosque encantado_98
+  - first:
+      213: 8685605893725556492
+    second: Baldosas de bosque encantado_99
+  - first:
+      213: 4159209072768343394
+    second: Baldosas de bosque encantado_100
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 901
+        width: 41
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b3b9d1b31adc2b80800000000000000
+      internalID: -8418113825339231303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_1
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 907
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 962850ac9649d5c80800000000000000
+      internalID: -8332340553483713943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_2
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 849
+        width: 46
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69dceda7ab3a44e40800000000000000
+      internalID: 5639812654695370134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_3
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 832
+        width: 168
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27a52a39cf76f85b0800000000000000
+      internalID: -5363954296668661134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_4
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 851
+        width: 75
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08b3fa2620a8a10e0800000000000000
+      internalID: -2298372916968998016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_5
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 834
+        width: 142
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a5c31ba382cf2ab0800000000000000
+      internalID: -5030588387982850654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_6
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 904
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65f6337fabfc5e820800000000000000
+      internalID: 2946989933102067542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_7
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 891
+        width: 47
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff4bd340ea34b0f50800000000000000
+      internalID: 6848642073021494527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_8
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 891
+        width: 37
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd5b8bb841f44d830800000000000000
+      internalID: 4094984910848701915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_9
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 899
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7358b318393e2b5e0800000000000000
+      internalID: -1895202270501698249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_10
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 907
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39e04496637045f80800000000000000
+      internalID: -8118856297966465389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_11
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 851
+        width: 155
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b101d84bc85c6a430800000000000000
+      internalID: 3793936944221458459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_12
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 897
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 593b2f33bd6d341f0800000000000000
+      internalID: -1061768850171579499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_13
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 802
+        width: 97
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff83d96a5cf620dd0800000000000000
+      internalID: -2521329946679494401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_14
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 818
+        width: 90
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a224ea970fa9d870800000000000000
+      internalID: 8708183801695838889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_15
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 914
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35c21fe218a6d7f30800000000000000
+      internalID: 4574929899549174867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_16
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 802
+        width: 140
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12b368b757f9209c0800000000000000
+      internalID: -3962429395200230623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_17
+      rect:
+        serializedVersion: 2
+        x: 1381
+        y: 865
+        width: 61
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04c9b0a73f677d390800000000000000
+      internalID: -7793629842044642240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_18
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 897
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95b56f2da883ed310800000000000000
+      internalID: 1431643900446399321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_19
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 875
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9c20a0f61ce7b880800000000000000
+      internalID: -8595141780542837602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_20
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 899
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0828a38edd36ab20800000000000000
+      internalID: 3145269415665739787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_21
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 899
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fee0c0f90d8252010800000000000000
+      internalID: 1163380955231817455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_22
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 867
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2a663dfdbc7a0550800000000000000
+      internalID: 6127847398429846058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_23
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 903
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 798ea744db52c8a80800000000000000
+      internalID: -8463348104908052329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_24
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 845
+        width: 71
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d429dcd8161c4f50800000000000000
+      internalID: 6866887827873408212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_25
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 863
+        width: 42
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2ffa898bd6d01050800000000000000
+      internalID: 5769347361055375149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_26
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 891
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 886f4fd40f8642410800000000000000
+      internalID: 1451400361229481608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_27
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 898
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb19604e684601650800000000000000
+      internalID: 6201567217403204028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_28
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 875
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2249bc28acc36760800000000000000
+      internalID: 7450023231277842988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_29
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 899
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f4fb469b789269e0800000000000000
+      internalID: -1629572458584738573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_30
+      rect:
+        serializedVersion: 2
+        x: 1409
+        y: 802
+        width: 127
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd1d7d831e3f901d0800000000000000
+      internalID: -3383905496345357861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_31
+      rect:
+        serializedVersion: 2
+        x: 1533
+        y: 873
+        width: 74
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53045665f82dc5470800000000000000
+      internalID: 8384808119328653365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_32
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 874
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 745368e3e52c4f0b0800000000000000
+      internalID: -5695713918685137593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_33
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 874
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74d381df0b69b2d60800000000000000
+      internalID: 7866546861037337927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_34
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 861
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5739fa1adba1f8eb0800000000000000
+      internalID: -4715520883069840523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_35
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 865
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5465220492548b380800000000000000
+      internalID: -8955331815554263483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_36
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 853
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81c1582301640f080800000000000000
+      internalID: -9155741007063213032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_37
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 830
+        width: 136
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae1f46f999e6e2f30800000000000000
+      internalID: 4552697879401394666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_38
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 859
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a96957bfc18837b70800000000000000
+      internalID: 8895603347046110874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_39
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 843
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3c2ac2a422909930800000000000000
+      internalID: 4147975942855863359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_40
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 845
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 100eb27324fdede70800000000000000
+      internalID: 9141989769095143425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_41
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 853
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73d51ebcc103d85e0800000000000000
+      internalID: -1905814167070089929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_42
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 839
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ff0d17a01ae26f30800000000000000
+      internalID: 4567470329351180273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_43
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 857
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d01688dd3a84fab00800000000000000
+      internalID: 841971523975143693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_44
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 827
+        width: 41
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6367e63fc57992200800000000000000
+      internalID: 155822087597880886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_45
+      rect:
+        serializedVersion: 2
+        x: 1354
+        y: 857
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ad278d66e1a03e90800000000000000
+      internalID: -7047955405782700639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_46
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 851
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a95854177dc91630800000000000000
+      internalID: 3898372863792011681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_47
+      rect:
+        serializedVersion: 2
+        x: 1453
+        y: 826
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd97cd50377184490800000000000000
+      internalID: -7761928174986036773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_48
+      rect:
+        serializedVersion: 2
+        x: 1573
+        y: 843
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ba9002f4293c14d0800000000000000
+      internalID: -3162590007479199050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_49
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 843
+        width: 59
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c614051b88e12d180800000000000000
+      internalID: -9092171125268397716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_50
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 800
+        width: 35
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98298f48f3b5f3b00800000000000000
+      internalID: 810466786321928841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_51
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 802
+        width: 34
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcda6f347e0f6cf90800000000000000
+      internalID: -6933589700221948467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_52
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 826
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2a5fa15d96896ef0800000000000000
+      internalID: -114412305282803153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_53
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 813
+        width: 14
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd993cfa79048fc40800000000000000
+      internalID: 5546253961339836892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_54
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 828
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad80223835c33c610800000000000000
+      internalID: 1640221018672990426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_55
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 828
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 254d5bddd0b09ca90800000000000000
+      internalID: -7293285967367646126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_56
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 816
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e7605a6e966272d0800000000000000
+      internalID: -3282448347825149981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_57
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 826
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1ba6aa8525456dc0800000000000000
+      internalID: -3646432295744263393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_58
+      rect:
+        serializedVersion: 2
+        x: 1443
+        y: 818
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0df95283579b26d0800000000000000
+      internalID: -3014149140669399795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_59
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 819
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7c6597ee6b6dca70800000000000000
+      internalID: 8848846966928796799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_60
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 802
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b65db4645bdb1cf40800000000000000
+      internalID: 5747083185767568747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_61
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 796
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87fec2a82a101de00800000000000000
+      internalID: 1067636384278048632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_62
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 812
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3afe8948b902b45f0800000000000000
+      internalID: -771487058847273053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_63
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 804
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e32c04609553b4540800000000000000
+      internalID: 4993143268343595582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_64
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 56
+        width: 1672
+        height: 750
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3856b78d3a43a2a0800000000000000
+      internalID: -6727451790231054276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_65
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 364
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 785d928e0820fed40800000000000000
+      internalID: 5615710013028423047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_66
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 306
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0405ae24fb7e9510800000000000000
+      internalID: 1557818809801573389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_67
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 356
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aa20d2b9c0ad4f70800000000000000
+      internalID: 9173164804172425893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_68
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 327
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66ed58a206662fd50800000000000000
+      internalID: 6769585753107586662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_69
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 291
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e183833c72d5d7730800000000000000
+      internalID: 3998454469535217694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_70
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 373
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99ce1ef8c66f85f20800000000000000
+      internalID: 3411747663863999641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_71
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 379
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c02f74f5cd7904a0800000000000000
+      internalID: -6626627087534972731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_72
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 307
+        width: 31
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 476d5500b1455b620800000000000000
+      internalID: 2789228019172365940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_73
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 390
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e636a62ffef8d7980800000000000000
+      internalID: -8539511057697578130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_74
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 358
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 199ac6f222cc58890800000000000000
+      internalID: -7456329160845383279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_75
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 445
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7b0d64f66ac98810800000000000000
+      internalID: 1768166872255892348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_76
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 291
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a16ffc8d078dbd40800000000000000
+      internalID: 5601782003788636576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_77
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 326
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 133d4238722645340800000000000000
+      internalID: 4851610620428342065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_78
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 405
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e2cabf5c0d9cf30800000000000000
+      internalID: 4596434443457801786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_79
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 370
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15f376e65877066a0800000000000000
+      internalID: -6458030450682675375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_80
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 111
+        width: 353
+        height: 329
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aaaba40684c2ec20800000000000000
+      internalID: 3234363562288458405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_81
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 382
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93c270ab113cdfe60800000000000000
+      internalID: 7997762994182761529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_82
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 226
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49b17d4d2dcfbafd0800000000000000
+      internalID: -2329490399789900908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_83
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 196
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90f29b7e7fdc75690800000000000000
+      internalID: -7613390180418244855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_84
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 372
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cadbd4d4f5704750800000000000000
+      internalID: 6287154774212860609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_85
+      rect:
+        serializedVersion: 2
+        x: 1317
+        y: 311
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faea95ed5a56f99e0800000000000000
+      internalID: -1612458378500919633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_86
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 371
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9facc94423191200800000000000000
+      internalID: 151173109071523743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_87
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 388
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21b7342aa669a5210800000000000000
+      internalID: 1322534825319693074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_88
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 340
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ed56276a9646dac0800000000000000
+      internalID: -3830796804062552607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_89
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 340
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c098c36f87c5220f0800000000000000
+      internalID: -1143249680801691380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_90
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 384
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f59fb2478e3e4c70800000000000000
+      internalID: 8957165459547854325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_91
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 354
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f48f8ce81119e750800000000000000
+      internalID: 6334613149619029241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_92
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 346
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea53cabbab8c18c00800000000000000
+      internalID: 901222104788907438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_93
+      rect:
+        serializedVersion: 2
+        x: 1437
+        y: 343
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a866f542ca61a41b0800000000000000
+      internalID: -5671695852119300470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_94
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 372
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3982717d90032200800000000000000
+      internalID: 153967488473925948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_95
+      rect:
+        serializedVersion: 2
+        x: 1525
+        y: 356
+        width: 30
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9662ee8295cc68d00800000000000000
+      internalID: 974691052683142761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_96
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 372
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 712a60d3833a3a8a0800000000000000
+      internalID: -6295008392196480489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_97
+      rect:
+        serializedVersion: 2
+        x: 1543
+        y: 376
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9926e86bed551b100800000000000000
+      internalID: 121973079949599385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_98
+      rect:
+        serializedVersion: 2
+        x: 1557
+        y: 342
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28f89b02555dcc580800000000000000
+      internalID: -8805428609818194046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_99
+      rect:
+        serializedVersion: 2
+        x: 1573
+        y: 331
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0f0d82ca88798870800000000000000
+      internalID: 8685605893725556492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Baldosas de bosque encantado_100
+      rect:
+        serializedVersion: 2
+        x: 1594
+        y: 380
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26d50f08d9a78b930800000000000000
+      internalID: 4159209072768343394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Baldosas de bosque encantado_0: -8418113825339231303
+      Baldosas de bosque encantado_1: -8332340553483713943
+      Baldosas de bosque encantado_10: -8118856297966465389
+      Baldosas de bosque encantado_100: 4159209072768343394
+      Baldosas de bosque encantado_11: 3793936944221458459
+      Baldosas de bosque encantado_12: -1061768850171579499
+      Baldosas de bosque encantado_13: -2521329946679494401
+      Baldosas de bosque encantado_14: 8708183801695838889
+      Baldosas de bosque encantado_15: 4574929899549174867
+      Baldosas de bosque encantado_16: -3962429395200230623
+      Baldosas de bosque encantado_17: -7793629842044642240
+      Baldosas de bosque encantado_18: 1431643900446399321
+      Baldosas de bosque encantado_19: -8595141780542837602
+      Baldosas de bosque encantado_2: 5639812654695370134
+      Baldosas de bosque encantado_20: 3145269415665739787
+      Baldosas de bosque encantado_21: 1163380955231817455
+      Baldosas de bosque encantado_22: 6127847398429846058
+      Baldosas de bosque encantado_23: -8463348104908052329
+      Baldosas de bosque encantado_24: 6866887827873408212
+      Baldosas de bosque encantado_25: 5769347361055375149
+      Baldosas de bosque encantado_26: 1451400361229481608
+      Baldosas de bosque encantado_27: 6201567217403204028
+      Baldosas de bosque encantado_28: 7450023231277842988
+      Baldosas de bosque encantado_29: -1629572458584738573
+      Baldosas de bosque encantado_3: -5363954296668661134
+      Baldosas de bosque encantado_30: -3383905496345357861
+      Baldosas de bosque encantado_31: 8384808119328653365
+      Baldosas de bosque encantado_32: -5695713918685137593
+      Baldosas de bosque encantado_33: 7866546861037337927
+      Baldosas de bosque encantado_34: -4715520883069840523
+      Baldosas de bosque encantado_35: -8955331815554263483
+      Baldosas de bosque encantado_36: -9155741007063213032
+      Baldosas de bosque encantado_37: 4552697879401394666
+      Baldosas de bosque encantado_38: 8895603347046110874
+      Baldosas de bosque encantado_39: 4147975942855863359
+      Baldosas de bosque encantado_4: -2298372916968998016
+      Baldosas de bosque encantado_40: 9141989769095143425
+      Baldosas de bosque encantado_41: -1905814167070089929
+      Baldosas de bosque encantado_42: 4567470329351180273
+      Baldosas de bosque encantado_43: 841971523975143693
+      Baldosas de bosque encantado_44: 155822087597880886
+      Baldosas de bosque encantado_45: -7047955405782700639
+      Baldosas de bosque encantado_46: 3898372863792011681
+      Baldosas de bosque encantado_47: -7761928174986036773
+      Baldosas de bosque encantado_48: -3162590007479199050
+      Baldosas de bosque encantado_49: -9092171125268397716
+      Baldosas de bosque encantado_5: -5030588387982850654
+      Baldosas de bosque encantado_50: 810466786321928841
+      Baldosas de bosque encantado_51: -6933589700221948467
+      Baldosas de bosque encantado_52: -114412305282803153
+      Baldosas de bosque encantado_53: 5546253961339836892
+      Baldosas de bosque encantado_54: 1640221018672990426
+      Baldosas de bosque encantado_55: -7293285967367646126
+      Baldosas de bosque encantado_56: -3282448347825149981
+      Baldosas de bosque encantado_57: -3646432295744263393
+      Baldosas de bosque encantado_58: -3014149140669399795
+      Baldosas de bosque encantado_59: 8848846966928796799
+      Baldosas de bosque encantado_6: 2946989933102067542
+      Baldosas de bosque encantado_60: 5747083185767568747
+      Baldosas de bosque encantado_61: 1067636384278048632
+      Baldosas de bosque encantado_62: -771487058847273053
+      Baldosas de bosque encantado_63: 4993143268343595582
+      Baldosas de bosque encantado_64: -6727451790231054276
+      Baldosas de bosque encantado_65: 5615710013028423047
+      Baldosas de bosque encantado_66: 1557818809801573389
+      Baldosas de bosque encantado_67: 9173164804172425893
+      Baldosas de bosque encantado_68: 6769585753107586662
+      Baldosas de bosque encantado_69: 3998454469535217694
+      Baldosas de bosque encantado_7: 6848642073021494527
+      Baldosas de bosque encantado_70: 3411747663863999641
+      Baldosas de bosque encantado_71: -6626627087534972731
+      Baldosas de bosque encantado_72: 2789228019172365940
+      Baldosas de bosque encantado_73: -8539511057697578130
+      Baldosas de bosque encantado_74: -7456329160845383279
+      Baldosas de bosque encantado_75: 1768166872255892348
+      Baldosas de bosque encantado_76: 5601782003788636576
+      Baldosas de bosque encantado_77: 4851610620428342065
+      Baldosas de bosque encantado_78: 4596434443457801786
+      Baldosas de bosque encantado_79: -6458030450682675375
+      Baldosas de bosque encantado_8: 4094984910848701915
+      Baldosas de bosque encantado_80: 3234363562288458405
+      Baldosas de bosque encantado_81: 7997762994182761529
+      Baldosas de bosque encantado_82: -2329490399789900908
+      Baldosas de bosque encantado_83: -7613390180418244855
+      Baldosas de bosque encantado_84: 6287154774212860609
+      Baldosas de bosque encantado_85: -1612458378500919633
+      Baldosas de bosque encantado_86: 151173109071523743
+      Baldosas de bosque encantado_87: 1322534825319693074
+      Baldosas de bosque encantado_88: -3830796804062552607
+      Baldosas de bosque encantado_89: -1143249680801691380
+      Baldosas de bosque encantado_9: -1895202270501698249
+      Baldosas de bosque encantado_90: 8957165459547854325
+      Baldosas de bosque encantado_91: 6334613149619029241
+      Baldosas de bosque encantado_92: 901222104788907438
+      Baldosas de bosque encantado_93: -5671695852119300470
+      Baldosas de bosque encantado_94: 153967488473925948
+      Baldosas de bosque encantado_95: 974691052683142761
+      Baldosas de bosque encantado_96: -6295008392196480489
+      Baldosas de bosque encantado_97: 121973079949599385
+      Baldosas de bosque encantado_98: -8805428609818194046
+      Baldosas de bosque encantado_99: 8685605893725556492
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1133 @@
+fileFormatVersion: 2
+guid: 84e6287ce4cbbf048b0c11fb5dbd2d36
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2453587245407116374
+    second: SurferExplorer_0
+  - first:
+      213: -4726820446875239906
+    second: SurferExplorer_1
+  - first:
+      213: -6097792680642046957
+    second: SurferExplorer_2
+  - first:
+      213: -4328510233602754266
+    second: SurferExplorer_3
+  - first:
+      213: 7895896817677111095
+    second: SurferExplorer_4
+  - first:
+      213: -1072142876728776237
+    second: SurferExplorer_5
+  - first:
+      213: 8562613337759958595
+    second: SurferExplorer_6
+  - first:
+      213: 4488132620699775646
+    second: SurferExplorer_7
+  - first:
+      213: 3541347141885162329
+    second: SurferExplorer_8
+  - first:
+      213: 2622799040228915514
+    second: SurferExplorer_9
+  - first:
+      213: 3402703964060550483
+    second: SurferExplorer_10
+  - first:
+      213: -7559272140572808349
+    second: SurferExplorer_11
+  - first:
+      213: 5947876756635684652
+    second: SurferExplorer_12
+  - first:
+      213: 1260575302359847417
+    second: SurferExplorer_13
+  - first:
+      213: -8903572696602322245
+    second: SurferExplorer_14
+  - first:
+      213: -3710154164049622210
+    second: SurferExplorer_15
+  - first:
+      213: 17240246228747749
+    second: SurferExplorer_16
+  - first:
+      213: 7047829299598614099
+    second: SurferExplorer_17
+  - first:
+      213: -7665641284910543192
+    second: SurferExplorer_18
+  - first:
+      213: -8622498110803573486
+    second: SurferExplorer_19
+  - first:
+      213: -2145266447695960297
+    second: SurferExplorer_20
+  - first:
+      213: -9043388442073167693
+    second: SurferExplorer_21
+  - first:
+      213: -2358609254720664038
+    second: SurferExplorer_22
+  - first:
+      213: 9092622567706500902
+    second: SurferExplorer_23
+  - first:
+      213: -664147879550550911
+    second: SurferExplorer_24
+  - first:
+      213: 6157488376224533471
+    second: SurferExplorer_25
+  - first:
+      213: -5543760639156179524
+    second: SurferExplorer_26
+  - first:
+      213: -7325773255270996403
+    second: SurferExplorer_27
+  - first:
+      213: -677982254344139192
+    second: SurferExplorer_28
+  - first:
+      213: 63729135136246941
+    second: SurferExplorer_29
+  - first:
+      213: -9217551640870187823
+    second: SurferExplorer_30
+  - first:
+      213: -4210720685053870496
+    second: SurferExplorer_31
+  - first:
+      213: 5875032366954401069
+    second: SurferExplorer_32
+  - first:
+      213: -2534755821623482857
+    second: SurferExplorer_33
+  - first:
+      213: -1851244172720711664
+    second: SurferExplorer_34
+  - first:
+      213: -2921444188155800770
+    second: SurferExplorer_35
+  - first:
+      213: -549857941980391392
+    second: SurferExplorer_36
+  - first:
+      213: -1056619300495207404
+    second: SurferExplorer_37
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SurferExplorer_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 639
+        width: 389
+        height: 385
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa36414666b13fdd0800000000000000
+      internalID: -2453587245407116374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SurferExplorer_1
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 647
+        width: 341
+        height: 327
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1ab2fae8d5f66eb0800000000000000
+      internalID: -4726820446875239906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SurferExplorer_2
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 699
+        width: 337
+        height: 274
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3149a5c4dd9406ba0800000000000000
+      internalID: -6097792680642046957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SurferExplorer_3
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 801
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 629f67f30ea0ee3c0800000000000000
+      internalID: -4328510233602754266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SurferExplorer_4
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 613
+        width: 403
+        height: 393
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73f08c8425cd39d60800000000000000
+      internalID: 7895896817677111095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SurferExplorer_5
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 770
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d9ad1cebbbfe11f0800000000000000
+      internalID: -1072142876728776237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SurferExplorer_6
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 775
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 346443ac67384d670800000000000000
+      internalID: 8562613337759958595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SurferExplorer_7
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 769
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9237a1e6dc094e30800000000000000
+      internalID: 4488132620699775646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SurferExplorer_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 309
+        width: 397
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 953f8627674652130800000000000000
+      internalID: 3541347141885162329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SurferExplorer_9
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 327
+        width: 397
+        height: 323
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a397416b4dd066420800000000000000
+      internalID: 2622799040228915514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SurferExplorer_10
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 499
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35584ad1a35d83f20800000000000000
+      internalID: 3402703964060550483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SurferExplorer_11
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 291
+        width: 355
+        height: 374
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36ba6a4f902181790800000000000000
+      internalID: -7559272140572808349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SurferExplorer_12
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 303
+        width: 377
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2f821f956a1b8250800000000000000
+      internalID: 5947876756635684652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SurferExplorer_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 374
+        width: 5
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f11ac50f867e7110800000000000000
+      internalID: 1260575302359847417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SurferExplorer_14
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 367
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbad62b3ec7207480800000000000000
+      internalID: -8903572696602322245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SurferExplorer_15
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 337
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3bc2ede172e28cc0800000000000000
+      internalID: -3710154164049622210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SurferExplorer_16
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 357
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e50e40a9ef3d3000800000000000000
+      internalID: 17240246228747749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SurferExplorer_17
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 325
+        width: 53
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35e5a20386beec160800000000000000
+      internalID: 7047829299598614099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SurferExplorer_18
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 347
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ae865d9ddb2e9590800000000000000
+      internalID: -7665641284910543192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SurferExplorer_19
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 341
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2158315f6abb65880800000000000000
+      internalID: -8622498110803573486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SurferExplorer_20
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 297
+        width: 37
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 717a48c288b7a32e0800000000000000
+      internalID: -2145266447695960297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SurferExplorer_21
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 289
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b80b58302e6f7280800000000000000
+      internalID: -9043388442073167693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SurferExplorer_22
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 0
+        width: 321
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1e0d681169844fd0800000000000000
+      internalID: -2358609254720664038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SurferExplorer_23
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 293
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62f98d0fc0c7f2e70800000000000000
+      internalID: 9092622567706500902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SurferExplorer_24
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 303
+        width: 27
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18c7f09b50978c6f0800000000000000
+      internalID: -664147879550550911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SurferExplorer_25
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 295
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdbc57ded0bc37550800000000000000
+      internalID: 6157488376224533471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SurferExplorer_26
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 289
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbdad4f121b9013b0800000000000000
+      internalID: -5543760639156179524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SurferExplorer_27
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 279
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d46e386b900a55a90800000000000000
+      internalID: -7325773255270996403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SurferExplorer_28
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 277
+        width: 31
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84e8cc55bb25796f0800000000000000
+      internalID: -677982254344139192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SurferExplorer_29
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 385
+        height: 289
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9c83ad8f4962e000800000000000000
+      internalID: 63729135136246941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SurferExplorer_30
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 261
+        width: 41
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc0d1b8e9da41080800000000000000
+      internalID: -9217551640870187823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SurferExplorer_31
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 39
+        width: 337
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06e79f6a8d38095c0800000000000000
+      internalID: -4210720685053870496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SurferExplorer_32
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 273
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2d4d3c7fce488150800000000000000
+      internalID: 5875032366954401069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SurferExplorer_33
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 19
+        width: 337
+        height: 277
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71667cb820db2dcd0800000000000000
+      internalID: -2534755821623482857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SurferExplorer_34
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 238
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0185874bb3f0f46e0800000000000000
+      internalID: -1851244172720711664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SurferExplorer_35
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 229
+        width: 23
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3318d54df1f477d0800000000000000
+      internalID: -2921444188155800770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SurferExplorer_36
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 63
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 028d4537d138e58f0800000000000000
+      internalID: -549857941980391392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SurferExplorer_37
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 33
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 414592b28522651f0800000000000000
+      internalID: -1056619300495207404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SurferExplorer_0: -2453587245407116374
+      SurferExplorer_1: -4726820446875239906
+      SurferExplorer_10: 3402703964060550483
+      SurferExplorer_11: -7559272140572808349
+      SurferExplorer_12: 5947876756635684652
+      SurferExplorer_13: 1260575302359847417
+      SurferExplorer_14: -8903572696602322245
+      SurferExplorer_15: -3710154164049622210
+      SurferExplorer_16: 17240246228747749
+      SurferExplorer_17: 7047829299598614099
+      SurferExplorer_18: -7665641284910543192
+      SurferExplorer_19: -8622498110803573486
+      SurferExplorer_2: -6097792680642046957
+      SurferExplorer_20: -2145266447695960297
+      SurferExplorer_21: -9043388442073167693
+      SurferExplorer_22: -2358609254720664038
+      SurferExplorer_23: 9092622567706500902
+      SurferExplorer_24: -664147879550550911
+      SurferExplorer_25: 6157488376224533471
+      SurferExplorer_26: -5543760639156179524
+      SurferExplorer_27: -7325773255270996403
+      SurferExplorer_28: -677982254344139192
+      SurferExplorer_29: 63729135136246941
+      SurferExplorer_3: -4328510233602754266
+      SurferExplorer_30: -9217551640870187823
+      SurferExplorer_31: -4210720685053870496
+      SurferExplorer_32: 5875032366954401069
+      SurferExplorer_33: -2534755821623482857
+      SurferExplorer_34: -1851244172720711664
+      SurferExplorer_35: -2921444188155800770
+      SurferExplorer_36: -549857941980391392
+      SurferExplorer_37: -1056619300495207404
+      SurferExplorer_4: 7895896817677111095
+      SurferExplorer_5: -1072142876728776237
+      SurferExplorer_6: 8562613337759958595
+      SurferExplorer_7: 4488132620699775646
+      SurferExplorer_8: 3541347141885162329
+      SurferExplorer_9: 2622799040228915514
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
