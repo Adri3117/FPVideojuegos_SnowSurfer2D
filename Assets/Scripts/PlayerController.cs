@@ -1,3 +1,4 @@
+
 using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -8,77 +9,109 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float bootsSpeed = 35f;
     [SerializeField] private ParticleSystem snowEffect;
     [SerializeField] private ScoreManager scoreManager;
-    
+
+    // Escudo
+    [SerializeField] private GameObject shieldVisual;
+    [SerializeField] private float shieldRecoveryForce = 3.5f;
+    [SerializeField] private float shieldRecoveryTorque = 1.5f;
+
+    // NUEVO: Power-up Pluma
+    [SerializeField] private float featherGravityMultiplier = 0.45f;
+
+    // NUEVO: HUD
+    [SerializeField] private PowerUpHUD powerUpHUD;
+
     SurfaceEffector2D surfaceEffector2D;
     Rigidbody2D rb;
 
-    float baseSpeed;    
+    float baseSpeed;
+    float originalGravityScale;
+
     InputAction moveAction;
     Vector2 moveInput;
-    float previousRotation; // Store the previous rotation of the player
-    float totalRotation; // Store the total rotation of the player
-    int flipCount; // Store the number of flips performed by the player
 
-    int activePowerUpsCount; // Track the number of active power-ups
+    float previousRotation;
+    float totalRotation;
+    int flipCount;
 
-    
-    private bool canControlPlayer = true; // Flag to control player input
+    int activePowerUpsCount;
 
-    public bool CanControlPlayer { get => canControlPlayer; set => canControlPlayer = value; }
+    private bool hasShield = false;
+    private bool hasX2 = false;
+    private bool hasFeather = false;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    private bool canControlPlayer = true;
+
+    public bool CanControlPlayer
+    {
+        get => canControlPlayer;
+        set => canControlPlayer = value;
+    }
+
     void Start()
     {
-        // Activate the selected character model 
-        transform.GetChild(0).GetChild(PlayerPrefs.GetInt("SelectedCharacter", 0)).gameObject.SetActive(true); 
+        // Activar personaje seleccionado
+        transform.GetChild(0)
+            .GetChild(PlayerPrefs.GetInt("SelectedCharacter", 0))
+            .gameObject.SetActive(true);
 
         moveAction = InputSystem.actions.FindAction("Move");
-        rb = GetComponent<Rigidbody2D>();
-        surfaceEffector2D = FindAnyObjectByType<SurfaceEffector2D>();
-        baseSpeed = surfaceEffector2D.speed; // Store the initial speed of the SurfaceEffector2D
-    }
-    
 
-    // Update is called once per frame
+        rb = GetComponent<Rigidbody2D>();
+
+        surfaceEffector2D = FindAnyObjectByType<SurfaceEffector2D>();
+
+        baseSpeed = surfaceEffector2D.speed;
+
+        // Guardar gravedad original
+        originalGravityScale = rb.gravityScale;
+
+        // El escudo empieza desactivado
+        if (shieldVisual != null)
+        {
+            shieldVisual.SetActive(false);
+        }
+    }
+
     void Update()
     {
-        if (!canControlPlayer) return; // If player input is disabled, exit the method
-        
-        PlayerTorque();     
+        if (!canControlPlayer) return;
+
+        PlayerTorque();
         BoostPlayer();
-        CalculateFlips();        
-        
+        CalculateFlips();
     }
 
-    /// <summary>
-    /// Calculates the number of flips the player has performed based on their rotation 
-    /// </summary>
     private void CalculateFlips()
     {
-        // Get the current rotation of the player in degrees
-        float currentRotation = transform.rotation.eulerAngles.z; 
-        // Calculate the change in rotation since the last frame
-        totalRotation += Mathf.DeltaAngle(previousRotation, currentRotation); 
-        
-        if (Math.Abs(totalRotation)> 340)
-        {
-            flipCount++; // Increment the flip count if the total rotation exceeds 360 degrees
-            
-            scoreManager.AddScore(flipCount*100); 
+        float currentRotation = transform.rotation.eulerAngles.z;
 
-            totalRotation = 0; // Reset the total rotation for the next flip            
+        totalRotation += Mathf.DeltaAngle(previousRotation, currentRotation);
+
+        if (Math.Abs(totalRotation) > 340)
+        {
+            flipCount++;
+
+            int points = flipCount * 100;
+
+            // NUEVO: Multiplicador X2
+            if (hasX2)
+            {
+                points *= 2;
+            }
+
+            scoreManager.AddScore(points);
+
+            totalRotation = 0;
         }
 
-        previousRotation = currentRotation; // Update the previous rotation for the next frame
-        
+        previousRotation = currentRotation;
     }
 
-    /// <summary>
-    /// Applies torque to the player based on the horizontal input from the Move action.
-    /// </summary>
     void PlayerTorque()
     {
-        moveInput = moveAction.ReadValue<Vector2>(); 
+        moveInput = moveAction.ReadValue<Vector2>();
+
         if (moveInput.x < 0)
         {
             rb.AddTorque(torqueAmount);
@@ -87,63 +120,199 @@ public class PlayerController : MonoBehaviour
         {
             rb.AddTorque(-torqueAmount);
         }
-        
     }
 
     void BoostPlayer()
     {
-        //Increase the player's speed when the up arrow key is pressed
-        //Surface Efector speed is increased to bootsSpeed
         if (moveInput.y > 0)
-        {     
-            surfaceEffector2D.speed = bootsSpeed; 
+        {
+            surfaceEffector2D.speed = bootsSpeed;
         }
         else
-        {         
-            surfaceEffector2D.speed = baseSpeed; // Return to normal speed
+        {
+            surfaceEffector2D.speed = baseSpeed;
         }
     }
 
-    // Detects when the player collides with the floor and plays the snow effect
     void OnCollisionEnter2D(Collision2D collision)
     {
         int layerIndex = LayerMask.NameToLayer("Floor");
+
         if (collision.gameObject.layer == layerIndex)
-        {            
-            snowEffect.Play();            
+        {
+            snowEffect.Play();
         }
     }
 
-    // Detects when the player exits the collision with the floor and stops the snow effect
     void OnCollisionExit2D(Collision2D collision)
     {
         int layerIndex = LayerMask.NameToLayer("Floor");
+
         if (collision.gameObject.layer == layerIndex)
-        {            
+        {
             snowEffect.Stop();
         }
     }
 
     public void ApplyPowerUp(PowerUpScriptableObject powerUpData)
     {
-        activePowerUpsCount++; // Increment the count of active power-ups
+        // ESCUDO
+        if (powerUpData.PowerUpType == "Shield")
+        {
+            hasShield = true;
+
+            if (shieldVisual != null)
+            {
+                shieldVisual.SetActive(true);
+            }
+
+            return;
+        }
+
+        // X2 DE PUNTUACIÓN
+        if (powerUpData.PowerUpType == "X2")
+        {
+            hasX2 = true;
+
+            if (powerUpHUD != null)
+            {
+                powerUpHUD.SetX2Active(true);
+            }
+
+            return;
+        }
+
+        // PLUMA: REDUCIR GRAVEDAD
+        if (powerUpData.PowerUpType == "Feather")
+        {
+            hasFeather = true;
+
+            rb.gravityScale = originalGravityScale * featherGravityMultiplier;
+
+            if (powerUpHUD != null)
+            {
+                powerUpHUD.SetFeatherActive(true);
+            }
+
+            return;
+        }
+
+        // POWER-UP ORIGINAL: SPEED
+        activePowerUpsCount++;
+
         if (powerUpData.PowerUpType == "Speed")
         {
-            baseSpeed += powerUpData.PowerUpValue; // Increase the base speed by the power-up value
-            bootsSpeed += powerUpData.PowerUpValue; // Increase the boots speed by the power-up value
+            baseSpeed += powerUpData.PowerUpValue;
+            bootsSpeed += powerUpData.PowerUpValue;
         }
     }
 
     public void DeactivatePowerUp(PowerUpScriptableObject powerUpData)
     {
-        activePowerUpsCount--; // Decrement the count of active power-ups
+        // DESACTIVAR ESCUDO
+        if (powerUpData.PowerUpType == "Shield")
+        {
+            hasShield = false;
+
+            if (shieldVisual != null)
+            {
+                shieldVisual.SetActive(false);
+            }
+
+            return;
+        }
+
+        // DESACTIVAR X2
+        if (powerUpData.PowerUpType == "X2")
+        {
+            hasX2 = false;
+
+            if (powerUpHUD != null)
+            {
+                powerUpHUD.SetX2Active(false);
+            }
+
+            return;
+        }
+
+        // RESTAURAR GRAVEDAD DE LA PLUMA
+        if (powerUpData.PowerUpType == "Feather")
+        {
+            hasFeather = false;
+
+            rb.gravityScale = originalGravityScale;
+
+            if (powerUpHUD != null)
+            {
+                powerUpHUD.SetFeatherActive(false);
+            }
+
+            return;
+        }
+
+        // POWER-UP ORIGINAL: SPEED
+        activePowerUpsCount--;
+
         if (activePowerUpsCount == 0)
         {
             if (powerUpData.PowerUpType == "Speed")
             {
-                baseSpeed -= powerUpData.PowerUpValue; // Decrease the base speed by the power-up value
-                bootsSpeed -= powerUpData.PowerUpValue; // Decrease the boots speed by the power-up value
+                baseSpeed -= powerUpData.PowerUpValue;
+                bootsSpeed -= powerUpData.PowerUpValue;
             }
         }
+    }
+
+    // CONSUMIR ESCUDO
+    public bool TryConsumeShield()
+    {
+        if (!hasShield)
+        {
+            return false;
+        }
+
+        hasShield = false;
+
+        if (shieldVisual != null)
+        {
+            shieldVisual.SetActive(false);
+        }
+
+        return true;
+    }
+
+    // RECUPERACIÓN TRAS IMPACTO CON ESCUDO
+    public void RecoverFromShieldHit()
+    {
+        if (rb == null) return;
+
+        rb.AddForce(
+            Vector2.up * shieldRecoveryForce,
+            ForceMode2D.Impulse
+        );
+
+        float rotationDirection;
+
+        if (moveInput.x < 0)
+        {
+            rotationDirection = 1f;
+        }
+        else if (moveInput.x > 0)
+        {
+            rotationDirection = -1f;
+        }
+        else if (Mathf.Abs(rb.angularVelocity) > 0.1f)
+        {
+            rotationDirection = Mathf.Sign(rb.angularVelocity);
+        }
+        else
+        {
+            rotationDirection = 1f;
+        }
+
+        rb.AddTorque(
+            rotationDirection * shieldRecoveryTorque,
+            ForceMode2D.Impulse
+        );
     }
 }
