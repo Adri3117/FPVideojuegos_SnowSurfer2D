@@ -1,46 +1,55 @@
 
 using System;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
 public class PlayerController : MonoBehaviour
 {
+    [Header("Movimiento")]
     [SerializeField] private float torqueAmount = 1f;
-    [SerializeField] private float bootsSpeed = 35f;
+    [SerializeField] private float jumpForce = 5.5f;
+
     [SerializeField] private ParticleSystem snowEffect;
     [SerializeField] private ScoreManager scoreManager;
 
-    // Escudo
+    [Header("Escudo")]
     [SerializeField] private GameObject shieldVisual;
     [SerializeField] private float shieldRecoveryForce = 3.5f;
     [SerializeField] private float shieldRecoveryTorque = 1.5f;
 
-    // NUEVO: Power-up Pluma
+    [Header("Pluma")]
     [SerializeField] private float featherGravityMultiplier = 0.45f;
 
-    // NUEVO: HUD
+    [Header("HUD")]
     [SerializeField] private PowerUpHUD powerUpHUD;
 
-    SurfaceEffector2D surfaceEffector2D;
-    Rigidbody2D rb;
+    private SurfaceEffector2D surfaceEffector2D;
+    private Rigidbody2D rb;
 
-    float baseSpeed;
-    float originalGravityScale;
+    private float baseSpeed;
+    private float originalGravityScale;
 
-    InputAction moveAction;
-    Vector2 moveInput;
+    private InputAction moveAction;
+    private Vector2 moveInput;
 
-    float previousRotation;
-    float totalRotation;
-    int flipCount;
+    private float previousVerticalInput;
 
-    int activePowerUpsCount;
+    private float previousRotation;
+    private float totalRotation;
+    private int flipCount;
+
+    private int activePowerUpsCount;
 
     private bool hasShield = false;
     private bool hasX2 = false;
     private bool hasFeather = false;
 
     private bool canControlPlayer = true;
+    private bool isGrounded = false;
+
+    private HashSet<Collider2D> floorContacts =
+        new HashSet<Collider2D>();
 
     public bool CanControlPlayer
     {
@@ -59,7 +68,8 @@ public class PlayerController : MonoBehaviour
 
         rb = GetComponent<Rigidbody2D>();
 
-        surfaceEffector2D = FindAnyObjectByType<SurfaceEffector2D>();
+        surfaceEffector2D =
+            FindAnyObjectByType<SurfaceEffector2D>();
 
         baseSpeed = surfaceEffector2D.speed;
 
@@ -78,15 +88,50 @@ public class PlayerController : MonoBehaviour
         if (!canControlPlayer) return;
 
         PlayerTorque();
-        BoostPlayer();
+        JumpPlayer();
         CalculateFlips();
     }
 
+    // SALTO
+    void JumpPlayer()
+    {
+        // Detectar una pulsación nueva de W
+        bool jumpPressed =
+            moveInput.y > 0 && previousVerticalInput <= 0;
+
+        if (jumpPressed && isGrounded)
+        {
+            // Eliminar la velocidad vertical acumulada
+            rb.linearVelocity = new Vector2(rb.linearVelocity.x, 0f);
+
+            // Aplicar impulso de salto controlado
+            rb.AddForce(
+                Vector2.up * jumpForce,
+                ForceMode2D.Impulse
+            );
+
+            isGrounded = false;
+            floorContacts.Clear();
+
+            if (snowEffect != null)
+            {
+                snowEffect.Stop();
+            }
+        }
+
+        previousVerticalInput = moveInput.y;
+    }
+
+    // PUNTUACIÓN POR VOLTERETAS
     private void CalculateFlips()
     {
-        float currentRotation = transform.rotation.eulerAngles.z;
+        float currentRotation =
+            transform.rotation.eulerAngles.z;
 
-        totalRotation += Mathf.DeltaAngle(previousRotation, currentRotation);
+        totalRotation += Mathf.DeltaAngle(
+            previousRotation,
+            currentRotation
+        );
 
         if (Math.Abs(totalRotation) > 340)
         {
@@ -94,7 +139,7 @@ public class PlayerController : MonoBehaviour
 
             int points = flipCount * 100;
 
-            // NUEVO: Multiplicador X2
+            // Multiplicador X2
             if (hasX2)
             {
                 points *= 2;
@@ -108,6 +153,7 @@ public class PlayerController : MonoBehaviour
         previousRotation = currentRotation;
     }
 
+    // CONTROL DE VOLTERETAS
     void PlayerTorque()
     {
         moveInput = moveAction.ReadValue<Vector2>();
@@ -122,25 +168,31 @@ public class PlayerController : MonoBehaviour
         }
     }
 
-    void BoostPlayer()
-    {
-        if (moveInput.y > 0)
-        {
-            surfaceEffector2D.speed = bootsSpeed;
-        }
-        else
-        {
-            surfaceEffector2D.speed = baseSpeed;
-        }
-    }
-
+    // COLISIONES CON EL SUELO
     void OnCollisionEnter2D(Collision2D collision)
     {
         int layerIndex = LayerMask.NameToLayer("Floor");
 
         if (collision.gameObject.layer == layerIndex)
         {
-            snowEffect.Play();
+            floorContacts.Add(collision.collider);
+            isGrounded = true;
+
+            if (snowEffect != null)
+            {
+                snowEffect.Play();
+            }
+        }
+    }
+
+    void OnCollisionStay2D(Collision2D collision)
+    {
+        int layerIndex = LayerMask.NameToLayer("Floor");
+
+        if (collision.gameObject.layer == layerIndex)
+        {
+            floorContacts.Add(collision.collider);
+            isGrounded = true;
         }
     }
 
@@ -150,10 +202,18 @@ public class PlayerController : MonoBehaviour
 
         if (collision.gameObject.layer == layerIndex)
         {
-            snowEffect.Stop();
+            floorContacts.Remove(collision.collider);
+
+            isGrounded = floorContacts.Count > 0;
+
+            if (!isGrounded && snowEffect != null)
+            {
+                snowEffect.Stop();
+            }
         }
     }
 
+    // ACTIVAR POWER-UPS
     public void ApplyPowerUp(PowerUpScriptableObject powerUpData)
     {
         // ESCUDO
@@ -187,7 +247,8 @@ public class PlayerController : MonoBehaviour
         {
             hasFeather = true;
 
-            rb.gravityScale = originalGravityScale * featherGravityMultiplier;
+            rb.gravityScale =
+                originalGravityScale * featherGravityMultiplier;
 
             if (powerUpHUD != null)
             {
@@ -203,13 +264,14 @@ public class PlayerController : MonoBehaviour
         if (powerUpData.PowerUpType == "Speed")
         {
             baseSpeed += powerUpData.PowerUpValue;
-            bootsSpeed += powerUpData.PowerUpValue;
+            surfaceEffector2D.speed = baseSpeed;
         }
     }
 
+    // DESACTIVAR POWER-UPS
     public void DeactivatePowerUp(PowerUpScriptableObject powerUpData)
     {
-        // DESACTIVAR ESCUDO
+        // ESCUDO
         if (powerUpData.PowerUpType == "Shield")
         {
             hasShield = false;
@@ -222,7 +284,7 @@ public class PlayerController : MonoBehaviour
             return;
         }
 
-        // DESACTIVAR X2
+        // X2
         if (powerUpData.PowerUpType == "X2")
         {
             hasX2 = false;
@@ -235,7 +297,7 @@ public class PlayerController : MonoBehaviour
             return;
         }
 
-        // RESTAURAR GRAVEDAD DE LA PLUMA
+        // PLUMA
         if (powerUpData.PowerUpType == "Feather")
         {
             hasFeather = false;
@@ -250,7 +312,7 @@ public class PlayerController : MonoBehaviour
             return;
         }
 
-        // POWER-UP ORIGINAL: SPEED
+        // SPEED
         activePowerUpsCount--;
 
         if (activePowerUpsCount == 0)
@@ -258,7 +320,7 @@ public class PlayerController : MonoBehaviour
             if (powerUpData.PowerUpType == "Speed")
             {
                 baseSpeed -= powerUpData.PowerUpValue;
-                bootsSpeed -= powerUpData.PowerUpValue;
+                surfaceEffector2D.speed = baseSpeed;
             }
         }
     }

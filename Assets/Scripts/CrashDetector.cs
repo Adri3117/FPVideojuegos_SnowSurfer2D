@@ -7,12 +7,10 @@ public class CrashDetector : MonoBehaviour
     [SerializeField] private float crashDelay = 1f;
     [SerializeField] private ParticleSystem crashEffect;
 
-    // NUEVO: Tiempo de protección después de consumir el escudo
     [SerializeField] private float shieldRecoveryProtection = 0.8f;
 
-    PlayerController playerController;
+    private PlayerController playerController;
 
-    // Contador de protección
     private float recoveryTimer = 0f;
 
     void Start()
@@ -20,7 +18,6 @@ public class CrashDetector : MonoBehaviour
         playerController = FindAnyObjectByType<PlayerController>();
     }
 
-    // NUEVO: Controlar el tiempo de recuperación
     void Update()
     {
         if (recoveryTimer > 0f)
@@ -29,40 +26,64 @@ public class CrashDetector : MonoBehaviour
         }
     }
 
+    // DETECCIÓN ORIGINAL DEL SUELO MEDIANTE TRIGGER
     void OnTriggerEnter2D(Collider2D other)
     {
         int layerIndex = LayerMask.NameToLayer("Floor");
 
         if (other.gameObject.layer == layerIndex)
         {
-            // Evitar impactos durante la recuperación del escudo
-            if (recoveryTimer > 0f)
-            {
-                return;
-            }
-
-            // Si tiene escudo, absorbe el impacto
-            if (playerController.TryConsumeShield())
-            {
-                // Aplicar recuperación únicamente al consumir el escudo
-                playerController.RecoverFromShieldHit();
-
-                // Activar protección temporal
-                recoveryTimer = shieldRecoveryProtection;
-
-                return;
-            }
-
-            // FUNCIONALIDAD ORIGINAL: morir si no tiene escudo
-            playerController.CanControlPlayer = false;
-            crashEffect.Play();
-
-            Invoke(nameof(ReloadScene), crashDelay);
+            HandleImpact();
         }
+    }
+
+    // DETECCIÓN DE ENEMIGOS MEDIANTE COLISIÓN FÍSICA
+    void OnCollisionEnter2D(Collision2D collision)
+    {
+        bool hitEnemy =
+            collision.gameObject.CompareTag("Enemy") ||
+            collision.transform.root.CompareTag("Enemy");
+
+        if (hitEnemy)
+        {
+            HandleImpact();
+        }
+    }
+
+    // GESTIONAR EL IMPACTO
+    private void HandleImpact()
+    {
+        if (playerController == null)
+            return;
+
+        if (recoveryTimer > 0f)
+            return;
+
+        // Si tiene escudo, consumirlo y recuperarse
+        if (playerController.TryConsumeShield())
+        {
+            playerController.RecoverFromShieldHit();
+
+            recoveryTimer = shieldRecoveryProtection;
+
+            return;
+        }
+
+        // Si no tiene escudo, morir
+        playerController.CanControlPlayer = false;
+
+        if (crashEffect != null)
+        {
+            crashEffect.Play();
+        }
+
+        Invoke(nameof(ReloadScene), crashDelay);
     }
 
     void ReloadScene()
     {
-        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+        SceneManager.LoadScene(
+            SceneManager.GetActiveScene().buildIndex
+        );
     }
 }
