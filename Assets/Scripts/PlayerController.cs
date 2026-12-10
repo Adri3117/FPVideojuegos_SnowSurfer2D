@@ -102,9 +102,19 @@ public class PlayerController : MonoBehaviour
     {
         if (!canControlPlayer) return;
 
-        PlayerTorque();
+        // LEER INPUT
+        moveInput = moveAction.ReadValue<Vector2>();
+
         JumpPlayer();
         CalculateFlips();
+    }
+
+    // FÍSICAS A FRECUENCIA FIJA
+    void FixedUpdate()
+    {
+        if (!canControlPlayer) return;
+
+        PlayerTorque();
     }
 
     // SALTO
@@ -167,8 +177,6 @@ public class PlayerController : MonoBehaviour
     // CONTROL DE VOLTERETAS
     void PlayerTorque()
     {
-        moveInput = moveAction.ReadValue<Vector2>();
-
         if (moveInput.x < 0)
         {
             rb.AddTorque(torqueAmount);
@@ -351,8 +359,6 @@ public class PlayerController : MonoBehaviour
     {
         if (rb == null) return;
 
-        // REBOTE VERTICAL CONTROLADO
-        // Independiente de la velocidad del jugador
         rb.linearVelocity = new Vector2(
             rb.linearVelocity.x,
             shieldRecoveryVerticalSpeed
