@@ -326,7 +326,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Snow SurFER 2D
+  m_text: 'Forest Rush
 
     (select Character)'
   m_isRightToLeft: 0

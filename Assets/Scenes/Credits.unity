@@ -326,7 +326,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Snow SurFER 2D
+  m_text: Forest Rush
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 02b13c2914a51d74aa856c834affe550, type: 2}
   m_sharedMaterial: {fileID: -7617287112064229967, guid: 02b13c2914a51d74aa856c834affe550, type: 2}
@@ -508,14 +508,14 @@ RectTransform:
   m_GameObject: {fileID: 972454838}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 0.55, y: 0.55, z: 0.55}
+  m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 1878959336}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
-  m_AnchoredPosition: {x: -135, y: -114}
+  m_AnchoredPosition: {x: -181, y: -144}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &972454840
@@ -538,11 +538,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Done by :  FP Videojuegos 2026
-
-    Assets by : Snow Surfer Assets
-
-    Music : Freemusic.org'
+  m_text: "Chatgpt: Players, Tileset, codigo y power ups.\n\nHUD y proyecto base: Sergio Banderas\n\nBackground: https://getassetpack.com/asset/free-parallax-2d-backgrounds\n\nEnemigo: https://getassetpack.com/asset/free-2d-casual-monsters\n\nDesarrollador del proyecto: Adri\xE1n Pedaraza Mac\xEDas\n\nAudio: https://www.youtube.com/watch?v=6tdPhknPRGg"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 02b13c2914a51d74aa856c834affe550, type: 2}
   m_sharedMaterial: {fileID: -7617287112064229967, guid: 02b13c2914a51d74aa856c834affe550, type: 2}
@@ -608,7 +604,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: -396.57965, w: 0}
+  m_margin: {x: 0, y: 0, z: -715.6526, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0

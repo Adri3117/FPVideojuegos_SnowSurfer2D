@@ -15,7 +15,7 @@ public class PlayerController : MonoBehaviour
 
     [Header("Escudo")]
     [SerializeField] private GameObject shieldVisual;
-    [SerializeField] private float shieldRecoveryForce = 3.5f;
+    [SerializeField] private float shieldRecoveryVerticalSpeed = 2.5f;
     [SerializeField] private float shieldRecoveryTorque = 1.5f;
 
     [Header("Pluma")]
@@ -59,11 +59,28 @@ public class PlayerController : MonoBehaviour
 
     void Start()
     {
-        // Activar personaje seleccionado
-        transform.GetChild(0)
-            .GetChild(PlayerPrefs.GetInt("SelectedCharacter", 0))
-            .gameObject.SetActive(true);
+        // SELECCIONAR PERSONAJE
+        Transform charactersParent = transform.GetChild(0);
 
+        int selectedCharacter =
+            PlayerPrefs.GetInt("SelectedCharacter", 0);
+
+        if (selectedCharacter < 0 ||
+            selectedCharacter >= charactersParent.childCount)
+        {
+            selectedCharacter = 0;
+        }
+
+        for (int i = 0; i < charactersParent.childCount; i++)
+        {
+            bool isSelected = (i == selectedCharacter);
+
+            charactersParent.GetChild(i).gameObject.SetActive(isSelected);
+        }
+
+        Debug.Log("Personaje seleccionado: " + selectedCharacter);
+
+        // INPUT
         moveAction = InputSystem.actions.FindAction("Move");
 
         rb = GetComponent<Rigidbody2D>();
@@ -73,10 +90,8 @@ public class PlayerController : MonoBehaviour
 
         baseSpeed = surfaceEffector2D.speed;
 
-        // Guardar gravedad original
         originalGravityScale = rb.gravityScale;
 
-        // El escudo empieza desactivado
         if (shieldVisual != null)
         {
             shieldVisual.SetActive(false);
@@ -95,16 +110,13 @@ public class PlayerController : MonoBehaviour
     // SALTO
     void JumpPlayer()
     {
-        // Detectar una pulsación nueva de W
         bool jumpPressed =
             moveInput.y > 0 && previousVerticalInput <= 0;
 
         if (jumpPressed && isGrounded)
         {
-            // Eliminar la velocidad vertical acumulada
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, 0f);
 
-            // Aplicar impulso de salto controlado
             rb.AddForce(
                 Vector2.up * jumpForce,
                 ForceMode2D.Impulse
@@ -139,7 +151,6 @@ public class PlayerController : MonoBehaviour
 
             int points = flipCount * 100;
 
-            // Multiplicador X2
             if (hasX2)
             {
                 points *= 2;
@@ -216,7 +227,6 @@ public class PlayerController : MonoBehaviour
     // ACTIVAR POWER-UPS
     public void ApplyPowerUp(PowerUpScriptableObject powerUpData)
     {
-        // ESCUDO
         if (powerUpData.PowerUpType == "Shield")
         {
             hasShield = true;
@@ -229,7 +239,6 @@ public class PlayerController : MonoBehaviour
             return;
         }
 
-        // X2 DE PUNTUACIÓN
         if (powerUpData.PowerUpType == "X2")
         {
             hasX2 = true;
@@ -242,7 +251,6 @@ public class PlayerController : MonoBehaviour
             return;
         }
 
-        // PLUMA: REDUCIR GRAVEDAD
         if (powerUpData.PowerUpType == "Feather")
         {
             hasFeather = true;
@@ -258,7 +266,6 @@ public class PlayerController : MonoBehaviour
             return;
         }
 
-        // POWER-UP ORIGINAL: SPEED
         activePowerUpsCount++;
 
         if (powerUpData.PowerUpType == "Speed")
@@ -271,7 +278,6 @@ public class PlayerController : MonoBehaviour
     // DESACTIVAR POWER-UPS
     public void DeactivatePowerUp(PowerUpScriptableObject powerUpData)
     {
-        // ESCUDO
         if (powerUpData.PowerUpType == "Shield")
         {
             hasShield = false;
@@ -284,7 +290,6 @@ public class PlayerController : MonoBehaviour
             return;
         }
 
-        // X2
         if (powerUpData.PowerUpType == "X2")
         {
             hasX2 = false;
@@ -297,7 +302,6 @@ public class PlayerController : MonoBehaviour
             return;
         }
 
-        // PLUMA
         if (powerUpData.PowerUpType == "Feather")
         {
             hasFeather = false;
@@ -312,7 +316,6 @@ public class PlayerController : MonoBehaviour
             return;
         }
 
-        // SPEED
         activePowerUpsCount--;
 
         if (activePowerUpsCount == 0)
@@ -348,9 +351,11 @@ public class PlayerController : MonoBehaviour
     {
         if (rb == null) return;
 
-        rb.AddForce(
-            Vector2.up * shieldRecoveryForce,
-            ForceMode2D.Impulse
+        // REBOTE VERTICAL CONTROLADO
+        // Independiente de la velocidad del jugador
+        rb.linearVelocity = new Vector2(
+            rb.linearVelocity.x,
+            shieldRecoveryVerticalSpeed
         );
 
         float rotationDirection;
